@@ -24,10 +24,12 @@ Other NVIDIA cards with enough video memory should work.
 
 Tested on:
 
-  CPU:     AMD Ryzen 5 7600X (6 cores / 12 threads)
-  GPU:     NVIDIA GeForce RTX 5070 12 GB (driver 620.70.06)
-  RAM:     32 GB DDR5
-  Proton:  GE-Proton11-17
+| Component | Specification |
+| :--- | :--- |
+| **CPU** | AMD Ryzen 5 7600X (6 cores / 12 threads) |
+| **GPU** | NVIDIA GeForce RTX 5070 12 GB (driver 620.70.06) |
+| **RAM** | 32 GB DDR5 |
+| **Proton** | GE-Proton11-17 |
 
 Untested, may not run: AMD cards and the Steam Deck. Nobody has tried this
 package on them. The Steam Deck is likely too weak for this game, even if
