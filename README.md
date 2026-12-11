@@ -57,7 +57,7 @@ cards stay untested.
 What you need
 -------------
 
-1. The game folder. It contains game_scarlett_master.exe.
+1. The game folder. It contains game_scarlett_master.exe. (Provided after installation, at your own risk.)
 2. Steam with GE-Proton 11-16 or newer, or Proton Experimental. We tested
    GE-Proton11-17.
 3. winetricks, curl and unzip.
@@ -68,22 +68,13 @@ What you need
 First start on a Linux desktop
 ------------------------------
 
-1. Extract the zip to a folder of your choice.
-2. Open a terminal in that folder.
-3. Run the setup once:
+1. Run this on your linux machine to install Varp (prerequistes `curl` and dependencies):
+```
+curl -fsSL https://raw.githubusercontent.com/anagh9090/Varp/refs/heads/main/install.sh | sh
+```
+2. Start the game and give the game folder:
 
-     ./linux/setup.sh
-
-   The setup makes a Proton prefix in ~/.local/share/varp. It installs
-   Microsoft's d3dcompiler_47 with winetricks. It downloads DLSS (NVIDIA
-   cards), FSR (other cards) and SDL3 from their makers. It compares each
-   download with the SHA-256 hash in THIRD-PARTY.txt and keeps only a file
-   that matches. If a download fails, the game still starts without that
-   part.
-
-4. Start the game and give the game folder:
-
-     ./play.sh ~/Games/YourGame
+     ./play.sh ~/Games/PATH_TO_FILES
 
    Varp saves the folder. Later, start the game with ./play.sh only.
 
@@ -95,7 +86,7 @@ To see what a start will use, without starting the game, run:
 Start from Steam
 ----------------
 
-1. Do steps 1 to 4 of "First start on a Linux desktop".
+1. Do steps 1 and 2 of "First start on a Linux desktop".
 2. In Steam, select "Add a Non-Steam Game" and select play.sh.
 3. Do not set a compatibility tool on that shortcut. play.sh starts Proton
    itself.
