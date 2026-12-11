@@ -10,6 +10,11 @@ and defaults that were tested on Linux. Like larp, it is free software
 under the GPL, version 3 or later.
 Source code: https://github.com/Lumice/larp-linux (GPL-3.0-or-later).
 
+### Install:
+Run this on your linux machine to install Varp (prerequistes `curl` and dependencies):
+```
+curl -fsSL https://raw.githubusercontent.com/anagh9090/Varp/refs/heads/main/install.sh | sh
+```
 
 What is tested
 --------------
@@ -154,6 +159,9 @@ Upstream reports that these shaders can make the rare "device lost" hang
 more likely on NVIDIA cards (https://github.com/larpcity/larp/pull/3813):
 if you see it, leave them off.
 
+### Downloading Assets
+--------------
+The `./linux/game.sh` contains download links to the game assets, downloading them can be illegal, download at your own risk, Varp is not associated with your decision.
 
 Known problems
 --------------
@@ -183,7 +191,7 @@ distribution (or Steam Deck) and Proton version you use.
 Licence and credits
 -------------------
 
-Varp, larp and VIctory are free software under the GNU General Public
+Varp, Warp, larp and VIctory are free software under the GNU General Public
 License, version 3 or later. See LICENSE. Varp is a fork of larp
 (https://github.com/larpcity/larp), which is a fork of VIctory. The
 launcher in linux/ is upstream larp's Linux launcher with changes for this
