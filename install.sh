@@ -122,7 +122,7 @@ main() {
   sleep 0.5
   pad
 
-  info "Copy ./linux/config.example.env to ~/.config/Varp/config.env and configure it."
+  info "Copy ./linux/config.example.env to ~/.config/varp/linux.env and configure it."
   sleep 0.5
   pad
   
