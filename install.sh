@@ -26,7 +26,7 @@ banner() {
   printf '%s%s' "${CYAN}${BOLD}" "${RESET}"
   printf '%s========================================%s\n' "${CYAN}" "${RESET}"
   printf '%s  Installing Varp - GTA VI Launcher%s\n' "${BOLD}" "${RESET}"
-  printf '%s  By Anagh Barnwal (fork of Warp<-Larp<-VIctory)%s\n' "${DIM}" "${RESET}"
+  printf '%s  By Anagh Barnwal (fork of larp<-VIctory)%s\n' "${DIM}" "${RESET}"
   printf '%s========================================%s\n\n' "${CYAN}" "${RESET}"
 }
 
